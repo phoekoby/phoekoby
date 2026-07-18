@@ -12,7 +12,7 @@
 
 ### 🛠 What I do
 
-- ⚙️ Backend for high-load services (~3k RPS) — full ownership from design to production
+- ⚙️ Backend for high-load services — full ownership from design to production
 - 🤖 Building **LLM + RAG agents**: driver support assistant, on-call duty assistant (MCP, sub-agents, tool-use)
 - 🧩 Reverse engineering & CTF — ELF binaries, IDA Pro, custom protocols (VrnCTF)
 - 🏠 Homelab: Kubernetes cluster on bare metal (containerd, Cilium, MetalLB)
